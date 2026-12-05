@@ -1,5 +1,8 @@
 
 <div align="center">
+  <img src="./assets/banner.png" width="100%" />
+</div>
+<div align="center">
 
 # <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="32"/> Hey there!
 
