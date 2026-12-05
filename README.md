@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./neptunia.png" width="10%" />
+  <img src="./chibi.png" width="10%" />
 </div>
 <div align="center">
 
