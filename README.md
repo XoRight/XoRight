@@ -6,14 +6,14 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=XoRight&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/XoRight?style=flat-square&color=06B6D4&label=FOLLOWERS)
-<div align="right">
-  <img src="./chibi.png" width="10%" />
-</div>
+
 <br>
 </div>
 <div align="center">
 
-
+<div align="left">
+  <img align="right" src="./neptunia.png" width="150" />
+</div>
 
 <table>
 <tr>
