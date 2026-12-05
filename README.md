@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&bg_color=00000000&hide_border=true&include_all_commits=true&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=XoRight&show_icons=true&theme=transparent&bg_color=00000000&hide_border=true&include_all_commits=true&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9" width="100%"/>
 
 </div>
 
