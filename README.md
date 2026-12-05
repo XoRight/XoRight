@@ -12,7 +12,7 @@
 <div align="center">
 
 <div align="left">
-  <img align="right" src="./neptunia.png" width="150" />
+  <img align="right" src="./chibi.png" width="150" />
 </div>
 
 <table>
