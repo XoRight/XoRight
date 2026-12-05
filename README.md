@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./755619643700267062.jpg" width="100%" height="180" />
+  <img src="./755619643700267062.png" width="100%" height="180" />
 </div>
 <div align="center">
 
