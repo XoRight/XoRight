@@ -5,8 +5,8 @@
 
 ### `Curious mind. Endless possibilities.`
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=06B6D4&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=XoRight&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/XoRight?style=flat-square&color=06B6D4&label=FOLLOWERS)
 
 <br>
 
