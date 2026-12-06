@@ -37,7 +37,6 @@
 </td>
 </tr>
 </table>
----
 
 ## ⚡ Things I work with
 
