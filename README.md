@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td valign="middle" width="85%">
-
+---
 **Languages & Development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
